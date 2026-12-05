@@ -1,0 +1,5 @@
+cluster_id,accounts,avg_mrr,total_arr,avg_tenure,avg_usage,avg_usage_trend,avg_nps,avg_tickets_3m,cluster_name
+3,552,1504.81,9967864.56,24.97,74.24,0.11,35.54,1.44,Enterprise Core Champions
+2,1803,202.93,4390556.52,12.38,67.32,-0.05,27.19,1.06,Growth-Stage Cohort
+1,1294,244.9,3802840.08,40.41,79.57,0.78,44.49,1.13,Mature Loyal Base
+0,422,357.11,1808428.32,23.87,29.94,-5.85,-18.56,4.14,Friction & Support-Heavy

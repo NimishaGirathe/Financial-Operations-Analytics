@@ -1,0 +1,5 @@
+payment_method,total_invoices,settled,recovered,written_off,gross_billed,processing_fees,net_collected,written_off_revenue,failure_rate_pct,recovery_rate_pct,fee_drag_pct
+Credit Card,57877,54780,2314,783,15357155.05,456573.93,14696582.09,203999.03,5.35,74.72,2.97
+ACH,31907,31126,574,207,13857609.19,149760.93,13616964.28,90883.98,2.45,73.5,1.08
+Wire Transfer,13917,13798,97,22,9144696.16,235821.19,8896176.84,12698.13,0.86,81.51,2.58
+Invoice Net-30,10897,10551,248,98,6369530.23,85557.17,6227330.5,56642.56,3.18,71.68,1.34

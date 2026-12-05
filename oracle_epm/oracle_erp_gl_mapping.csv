@@ -1,0 +1,8 @@
+oracle_erp_source_table,subledger_event,transaction_filter,debit_account,credit_account,essbase_member
+RA_CUSTOMER_TRX_ALL,New Subscription / Recurring Invoice,"transaction_type IN ('New', 'Recurring')",12100 - Accounts Receivable,40100 - Gross Subscription Revenue,40100_Gross_Sub_Revenue
+RA_CUSTOMER_TRX_ALL,Seat / Tier Expansion Upsell,transaction_type = 'Expansion',12100 - Accounts Receivable,40200 - Expansion Revenue,40200_Expansion_Revenue
+AR_ADJUSTMENTS_ALL,Failed Payment Write-Off / Bad Debt,billing_status = 'Written-Off',40300 - Billing Leakage & Write-Offs,12100 - Accounts Receivable,40300_Billing_Leakage
+GL_JE_LINES (Usage Allocation),Cloud Infrastructure & Seat Hosting,is_active = 1,51100 - COGS Cloud Hosting,21200 - Accrued Cloud Infra,51100_COGS_Hosting
+GL_JE_LINES (Service Cloud),Customer Support Ticket Allocation,support_tickets > 0,51200 - COGS Support Ops,21300 - Accrued Support Labor,51200_COGS_Support
+CE_STATEMENT_LINES (Cash Mgmt),Merchant & Wire Gateway Fees,processing_fee > 0,51300 - COGS Payment Fees,10100 - Cash Clearing,51300_COGS_Payment_Fees
+AP_INVOICES_ALL (GTM/CRM),Customer Acquisition Spend (CAC),cohort_month = year_month,61100 - OpEx S&M CAC,20100 - Accounts Payable,61100_SM_CAC_Spend

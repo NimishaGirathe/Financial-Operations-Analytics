@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SaaS Financial Operations & FP&A Executive Dashboard</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 24px 36px; background: #f8fafc; color: #0f172a; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px 24px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    h2 { color: #1b365d; margin-top: 0; font-size: 18px; }
+    .risk-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .risk-table th { background: #1b365d; color: #ffffff; text-align: left; padding: 8px 10px; }
+    .risk-table td { padding: 7px 10px; border-bottom: 1px solid #e2e8f0; }
+    .risk-table tr:nth-child(even) { background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <div class="card"><div style="height:1150px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.6.0.min.js" integrity="sha256-QaOVwtVY0T02VaHrr6pnoHLCwayMJp4O5n4YyaE3rJk=" crossorigin="anonymous"></script>                <div id="9c38c6b2-c310-4dd5-8f25-1319c84cfba8" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("9c38c6b2-c310-4dd5-8f25-1319c84cfba8")) {                    Plotly.newPlot(                        "9c38c6b2-c310-4dd5-8f25-1319c84cfba8",                        [{"hovertemplate":"%{x}: $%{y:,.0f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1B365D","width":2.8},"mode":"lines","name":"Historical Revenue","x":["2020-01","2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12"],"y":{"dtype":"f8","bdata":"uB6F69E510ApXI\u002fCDcHiQOxRuB61+O1AzczMzPBH80AzMzMzb0D3QOxRuB6tA\u002f1AzczMzBArAUGPwvUopqIDQUjhehRmowZBFK5H4Qz\u002fCEHD9ShcBSUMQTMzMzPRNA9B7FG4Hgn5EUEK16Nw8IwTQR+F61GPwhRBpHA9Cm0GFkGF61G4xiEXQUjhehT16hhBj8L1KHJ9GUH2KFyPk1waQcP1KFz9fxxBpHA9CnXZHUEK16NwzEIgQZqZmZlpJCFB7FG4no8UIkGamZkZgLAiQXsUrkc8lCNBzczMzHZZJEFxPQpXHQElQYXrUTiRmCVBMzMzM5UVJkHsUbielBsmQWZmZubpuiZBFa5HYUZzJ0EfhetRTnYoQTMzM7PITSlBexSuxyxzKkFxPQrXWCMrQaRwPYon2StBCtej8CQGLUEK16PwEZAtQVK4HgUVli5B16NwvQkRL0F7FK5HvPQvQbgehSt+VzBB4XoUbkvGMEHXo3C92WgxQY\u002fC9WhZJDJBzczMTA6+MkFmZmYmOVszQaRwPYqU0zNBpHA9Sp5aNEEK16NwNs80QQAAAEAGpTVB4XoU7sQONkHsUbjeqHQ2QQrXo3CR2jZBMzMz86B+N0FmZmZmYkY4QcP1KBw8NTlB"},"type":"scatter","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}: $%{y:,.0f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#15803D","dash":"dash","width":2.3},"mode":"lines+markers","name":"Forecast Upside","x":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12"],"y":{"dtype":"f8","bdata":"ZmZmJg0QOkGuR+E6O9A6QZqZmdlFgDtBmpmZmSYpPEGamZnZGNQ8QT0K16Ossz1BKVyPwv1YPkFxPQpXMtw+QQAAAADRaT9BUrgeZeEpQEGkcD2KDZlAQeF6FO5KNEFB"},"type":"scatter","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}: $%{y:,.0f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#2B6CB0","dash":"solid","width":2.3},"mode":"lines+markers","name":"Forecast Base","x":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12"],"y":{"dtype":"f8","bdata":"H4XrEeHdOUG4HoUrvX86Qa5H4Tq\u002fEjtBSOF6lAWfO0FmZmYm5iw8QaRwPcr26TxBhetROCZyPUEK16OwUts9QQrXo7CvTT5BPQrXIxMTP0HsUbheo80\u002fQT0K18Ooa0BB"},"type":"scatter","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}: $%{y:,.0f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#DC2626","dash":"dash","width":2.3},"mode":"lines+markers","name":"Forecast Downside","x":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12"],"y":{"dtype":"f8","bdata":"KVyPwlKaOUEK16NwXhM6QXE9CpelfzpB16Nw\u002fQbmOkGamZlZjE07QaRwPcqf3DtBUrgeRdY+PEEpXI8Ct4Y8QSlcjwIy1jxB16NwfXxrPUHhehSuV\u002fc9Qc3MzEyVxT5B"},"type":"scatter","xaxis":"x","yaxis":"y"},{"decreasing":{"marker":{"color":"#DC2626"}},"increasing":{"marker":{"color":"#0D9488"}},"measure":["absolute","relative","relative","relative","relative","total"],"name":"FY24 MRR Bridge","orientation":"v","text":["$1.19M","$+485K","$+82K","$-5K","$-93K","$1.66M"],"textposition":"outside","totals":{"marker":{"color":"#1B365D"}},"x":["Open FY24","+ New MRR","+ Expansion","- Contraction","- Churn","Close FY24"],"y":[1194571.18,485225.51,82497.34,-4766.97,-93386.27,0],"type":"waterfall","xaxis":"x2","yaxis":"y2"},{"marker":{"color":"#2B6CB0"},"name":"Current ARR ($M)","text":["$7.80M","$6.95M","$3.94M","$1.28M"],"textposition":"auto","x":["Mid-Market","Enterprise","Small Business","Startup"],"y":{"dtype":"f8","bdata":"TfdbtxguH0DJxHPXjskbQDMMDuX6jQ9AR\u002fhiGEWJ9D8="},"type":"bar","xaxis":"x3","yaxis":"y3"},{"line":{"color":"#D97706","width":3},"marker":{"size":9},"mode":"lines+markers+text","name":"FY24 Ann. NRR (%)","text":["98.5%","105.6%","92.5%","88.4%"],"textposition":"top center","x":["Mid-Market","Enterprise","Small Business","Startup"],"y":{"dtype":"f8","bdata":"UrgeheuhWECkcD0K12NaQB+F61G4HldAKVyPwvUYVkA="},"type":"scatter","xaxis":"x3","yaxis":"y4"},{"marker":{"color":["#DC2626","#DC2626","#DC2626","#DC2626","#DC2626","#15803D","#15803D"]},"name":"GL Profit Variance ($K)","orientation":"h","text":["$-303.0K","$-80.0K","$-23.2K","$-18.6K","$-10.9K","$+4.9K","$+58.6K"],"textposition":"auto","x":{"dtype":"f8","bdata":"fEljtI7vcsBxzojS3gJUwDlAMEePJzfAVDpY\u002f+eQMsBuxf6ye9IlwF4M5US7yhNAEAGHUKVGTUA="},"y":["Gross Subscription & New ARR Revenue","COGS - Cloud Infrastructure & Hosting","COGS - Customer Support Operations","Billing Leakage \u002f Contraction & Write-Offs","COGS - Payment Gateway & Bank Fees","Expansion & Seat Upgrade Revenue","OpEx - Customer Acquisition (S&M \u002f CAC)"],"type":"bar","xaxis":"x4","yaxis":"y5"},{"marker":{"color":"#D97706"},"name":"Processing Fees ($K)","x":["Credit Card","ACH","Wire Transfer","Invoice Net-30"],"y":{"dtype":"f8","bdata":"GEM50S6JfEBzEd+JWbhiQKw5QDBHem1A\u002fRNcrKhjVUA="},"type":"bar","xaxis":"x5","yaxis":"y6"},{"marker":{"color":"#DC2626"},"name":"Written-Off Leakage ($K)","x":["Credit Card","ACH","Wire Transfer","Invoice Net-30"],"y":{"dtype":"f8","bdata":"IjfDDfh\u002faUBblNkgk7hWQIS2nEtxZSlA39v0Zz9STEA="},"type":"bar","xaxis":"x5","yaxis":"y6"},{"marker":{"color":["#15803D","#2B6CB0","#D97706","#DC2626"]},"name":"Expected ARR at Risk ($K)","text":["$122K (3483 accts)","$71K (222 accts)","$159K (197 accts)","$266K (169 accts)"],"textposition":"auto","x":["Low Risk","Moderate Risk","High Risk","Critical Risk"],"y":{"dtype":"f8","bdata":"+fcZFw6YXkBtBOJ1\u002fcZRQFDHYwYq02NAUTHO3wSccEA="},"type":"bar","xaxis":"x6","yaxis":"y7"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.425]},"yaxis":{"anchor":"x","domain":[0.74,1.0]},"xaxis2":{"anchor":"y2","domain":[0.515,0.94]},"yaxis2":{"anchor":"x2","domain":[0.74,1.0]},"xaxis3":{"anchor":"y3","domain":[0.0,0.425]},"yaxis3":{"anchor":"x3","domain":[0.37,0.63]},"yaxis4":{"anchor":"x3","overlaying":"y3","side":"right"},"xaxis4":{"anchor":"y5","domain":[0.515,0.94]},"yaxis5":{"anchor":"x4","domain":[0.37,0.63]},"xaxis5":{"anchor":"y6","domain":[0.0,0.425]},"yaxis6":{"anchor":"x5","domain":[0.0,0.26]},"xaxis6":{"anchor":"y7","domain":[0.515,0.94]},"yaxis7":{"anchor":"x6","domain":[0.0,0.26]},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Monthly Recognized Revenue & FY25 FP&A Scenarios","x":0.2125,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"FY2024 MRR Waterfall Bridge ($)","x":0.7275,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Segment Active ARR ($M) & Annualized NRR (%)","x":0.2125,"xanchor":"center","xref":"paper","y":0.63,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"FY24 Oracle GL Profit Variance vs Budget ($K)","x":0.7275,"xanchor":"center","xref":"paper","y":0.63,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Oracle AR Payment Method Friction (Fees + Write-Offs $K)","x":0.2125,"xanchor":"center","xref":"paper","y":0.26,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Active Base Expected ARR at Risk by Churn Tier","x":0.7275,"xanchor":"center","xref":"paper","y":0.26,"yanchor":"bottom","yref":"paper"}],"title":{"text":"\u003cb\u003eSaaS Financial Operations & Oracle EPM Executive Dashboard\u003c\u002fb\u003e\u003cbr\u003e\u003csup\u003eDec 2024 ARR: $19.97M | FY24 Rev: $17.11M | Gross Margin: 82.2% | Enterprise NRR: 105.6% | FY25 Base Plan: $22.90M | Top-250 Churn ROI: 300%\u003c\u002fsup\u003e","x":0.5},"legend":{"orientation":"h","yanchor":"bottom","y":-0.09,"xanchor":"center","x":0.5},"margin":{"t":100,"b":110,"l":70,"r":40},"height":1150,"barmode":"stack"},                        {"responsive": true}                    )                };            </script>        </div></div>
+  <div class="card">
+    <h2>Top 15 Active Accounts Ranked by Calibrated Expected ARR at Risk (Dec 2024 Snapshot)</h2>
+    <p style="color:#475569;font-size:13px;">Scored using leakage-free 5-fold sigmoid-calibrated Random Forest (Holdout ROC-AUC 0.9398, Brier 0.0274). Zero already-churned accounts included.</p>
+    <table border="1" class="dataframe risk-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>customer_id</th>
+      <th>segment</th>
+      <th>plan</th>
+      <th>payment_method</th>
+      <th>annual_arr</th>
+      <th>usage_score</th>
+      <th>usage_trend_3m</th>
+      <th>tickets_last_3m</th>
+      <th>churn_probability</th>
+      <th>expected_arr_at_risk</th>
+      <th>risk_tier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CUST_01030</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>Credit Card</td>
+      <td>16,545.12</td>
+      <td>5.00</td>
+      <td>-7.86</td>
+      <td>14</td>
+      <td>0.50</td>
+      <td>8,229.54</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_02121</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>Wire Transfer</td>
+      <td>16,115.64</td>
+      <td>5.00</td>
+      <td>0.00</td>
+      <td>12</td>
+      <td>0.50</td>
+      <td>8,123.89</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_03336</td>
+      <td>Enterprise</td>
+      <td>Enterprise</td>
+      <td>Wire Transfer</td>
+      <td>18,154.92</td>
+      <td>5.00</td>
+      <td>0.00</td>
+      <td>9</td>
+      <td>0.42</td>
+      <td>7,674.08</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_03554</td>
+      <td>Small Business</td>
+      <td>Enterprise</td>
+      <td>Credit Card</td>
+      <td>19,299.24</td>
+      <td>21.00</td>
+      <td>-16.80</td>
+      <td>4</td>
+      <td>0.39</td>
+      <td>7,522.84</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_01696</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>17,051.52</td>
+      <td>5.00</td>
+      <td>-1.79</td>
+      <td>8</td>
+      <td>0.44</td>
+      <td>7,419.12</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_01963</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>Wire Transfer</td>
+      <td>14,822.88</td>
+      <td>8.60</td>
+      <td>-18.70</td>
+      <td>5</td>
+      <td>0.50</td>
+      <td>7,375.87</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_04676</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>15,546.00</td>
+      <td>5.50</td>
+      <td>-0.59</td>
+      <td>6</td>
+      <td>0.47</td>
+      <td>7,329.94</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_00814</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>16,158.72</td>
+      <td>5.00</td>
+      <td>0.00</td>
+      <td>8</td>
+      <td>0.45</td>
+      <td>7,300.51</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_01974</td>
+      <td>Enterprise</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>15,964.68</td>
+      <td>5.00</td>
+      <td>0.00</td>
+      <td>4</td>
+      <td>0.44</td>
+      <td>7,026.06</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_01778</td>
+      <td>Enterprise</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>19,459.44</td>
+      <td>8.40</td>
+      <td>-13.78</td>
+      <td>5</td>
+      <td>0.35</td>
+      <td>6,723.24</td>
+      <td>High Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_00991</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>15,315.00</td>
+      <td>7.70</td>
+      <td>-19.35</td>
+      <td>3</td>
+      <td>0.43</td>
+      <td>6,634.46</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_02288</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>Wire Transfer</td>
+      <td>15,268.92</td>
+      <td>19.30</td>
+      <td>-13.68</td>
+      <td>4</td>
+      <td>0.40</td>
+      <td>6,106.04</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_01243</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>ACH</td>
+      <td>15,719.40</td>
+      <td>18.10</td>
+      <td>2.37</td>
+      <td>10</td>
+      <td>0.38</td>
+      <td>5,989.09</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_03250</td>
+      <td>Mid-Market</td>
+      <td>Enterprise</td>
+      <td>Credit Card</td>
+      <td>12,538.08</td>
+      <td>5.00</td>
+      <td>-17.96</td>
+      <td>4</td>
+      <td>0.47</td>
+      <td>5,929.26</td>
+      <td>Critical Risk</td>
+    </tr>
+    <tr>
+      <td>CUST_02356</td>
+      <td>Enterprise</td>
+      <td>Enterprise</td>
+      <td>Wire Transfer</td>
+      <td>15,767.88</td>
+      <td>45.30</td>
+      <td>-8.67</td>
+      <td>1</td>
+      <td>0.37</td>
+      <td>5,886.15</td>
+      <td>Critical Risk</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+</body>
+</html>

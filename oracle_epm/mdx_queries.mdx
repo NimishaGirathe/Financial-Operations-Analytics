@@ -1,0 +1,23 @@
+-- ============================================================================
+-- Essbase ASO / Hybrid MDX Queries for Smart View & Executive Reporting
+-- ============================================================================
+
+-- Query 1: FY24 Quarterly P&L Actual vs Budget by Customer Segment
+SELECT
+    { [Scenario].[Actual], [Scenario].[Budget], [Scenario].[Var_Act_vs_Bud], [Scenario].[Var_Pct] } ON COLUMNS,
+    NON EMPTY CrossJoin(
+        { [Segment].[Enterprise], [Segment].[Mid-Market], [Segment].[Small Business], [Segment].[Startup] },
+        { [Account].[Net_Recognized_Revenue], [Account].[Total_COGS], [Account].[Gross_Profit], [Account].[Gross_Margin_Pct], [Account].[Operating_Contribution_Margin] }
+    ) ON ROWS
+FROM [FINOPS].[SaaS_PL]
+WHERE ( [Years].[FY24], [Period].[YearTotal], [Entity].[Total_Global] );
+
+-- Query 2: FY25 Base vs Upside vs Downside Scenario Bridge by Quarter
+SELECT
+    { [Period].[Q1], [Period].[Q2], [Period].[Q3], [Period].[Q4], [Period].[YearTotal] } ON COLUMNS,
+    CrossJoin(
+        { [Scenario].[Forecast_Base], [Scenario].[Forecast_Upside], [Scenario].[Forecast_Downside] },
+        { [Account].[Net_Recognized_Revenue], [Account].[Gross_Profit], [Account].[Operating_Contribution_Margin] }
+    ) ON ROWS
+FROM [FINOPS].[SaaS_PL]
+WHERE ( [Years].[FY25], [Entity].[Total_Global], [Segment].[Total_Segments] );

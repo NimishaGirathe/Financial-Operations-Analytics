@@ -1,0 +1,5 @@
+risk_tier,active_accounts,total_arr,expected_arr_at_risk,avg_churn_prob,avg_usage_score
+Low Risk,3483,17884191.0,122375.86,0.01,73.28
+Moderate Risk,222,807506.88,71109.22,0.09,50.28
+High Risk,197,679042.92,158598.88,0.24,40.92
+Critical Risk,169,598948.68,265751.19,0.45,20.62

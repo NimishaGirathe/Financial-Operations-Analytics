@@ -1,0 +1,189 @@
+{
+  "application": "FINOPS",
+  "cube": "SaaS_PL",
+  "storage_type": "BSO_Hybrid",
+  "description": "SaaS Financial Operations & FP&A Cube linking Oracle Fusion AR/GL to Revenue, COGS, and SaaS KPIs",
+  "dimensions": [
+    {
+      "name": "Account",
+      "type": "Accounts",
+      "members": [
+        {
+          "name": "Operating_Contribution_Margin",
+          "alias": "70000 - Operating Contribution Margin",
+          "storage": "DynamicCalc",
+          "formula": "\"Gross_Profit\" - \"SM_CAC_Spend\";"
+        },
+        {
+          "name": "Gross_Profit",
+          "alias": "49000 - Gross Profit",
+          "storage": "DynamicCalc",
+          "unary_op": "+",
+          "formula": "\"Net_Recognized_Revenue\" - \"Total_COGS\";"
+        },
+        {
+          "name": "Net_Recognized_Revenue",
+          "alias": "40000 - Net Recognized Revenue",
+          "storage": "DynamicCalc",
+          "unary_op": "+",
+          "children": [
+            {
+              "name": "40100_Gross_Sub_Revenue",
+              "alias": "40100 - Gross Subscription & New ARR",
+              "storage": "StoreData",
+              "unary_op": "+"
+            },
+            {
+              "name": "40200_Expansion_Revenue",
+              "alias": "40200 - Expansion & Seat Upgrades",
+              "storage": "StoreData",
+              "unary_op": "+"
+            },
+            {
+              "name": "40300_Billing_Leakage",
+              "alias": "40300 - Billing Leakage & Write-Offs",
+              "storage": "StoreData",
+              "unary_op": "+"
+            }
+          ]
+        },
+        {
+          "name": "Total_COGS",
+          "alias": "51000 - Total COGS",
+          "storage": "DynamicCalc",
+          "unary_op": "-",
+          "children": [
+            {
+              "name": "51100_COGS_Hosting",
+              "alias": "51100 - Cloud Infra & Hosting",
+              "storage": "StoreData",
+              "unary_op": "+"
+            },
+            {
+              "name": "51200_COGS_Support",
+              "alias": "51200 - Customer Support Ops",
+              "storage": "StoreData",
+              "unary_op": "+"
+            },
+            {
+              "name": "51300_COGS_Payment_Fees",
+              "alias": "51300 - Payment Gateway & Bank Fees",
+              "storage": "StoreData",
+              "unary_op": "+"
+            }
+          ]
+        },
+        {
+          "name": "61100_SM_CAC_Spend",
+          "alias": "61100 - Sales & Marketing (CAC)",
+          "storage": "StoreData",
+          "unary_op": "-"
+        },
+        {
+          "name": "Gross_Margin_Pct",
+          "storage": "DynamicCalc",
+          "two_pass": true,
+          "formula": "@CALCMODE(CELL); (\"Gross_Profit\" / \"Net_Recognized_Revenue\") * 100;"
+        },
+        {
+          "name": "Ending_MRR",
+          "storage": "StoreData",
+          "time_balance": "Last"
+        },
+        {
+          "name": "ARR",
+          "storage": "DynamicCalc",
+          "two_pass": true,
+          "formula": "\"Ending_MRR\" * 12;"
+        },
+        {
+          "name": "Monthly_NRR_Pct",
+          "storage": "DynamicCalc",
+          "two_pass": true,
+          "formula": "((\"Opening_MRR\" + \"Expansion_MRR\" - \"Contraction_MRR\" - \"Churned_MRR\") / \"Opening_MRR\") * 100;"
+        }
+      ]
+    },
+    {
+      "name": "Period",
+      "type": "Time",
+      "hierarchy": {
+        "YearTotal": {
+          "Q1": [
+            "Jan",
+            "Feb",
+            "Mar"
+          ],
+          "Q2": [
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "Q3": [
+            "Jul",
+            "Aug",
+            "Sep"
+          ],
+          "Q4": [
+            "Oct",
+            "Nov",
+            "Dec"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Years",
+      "members": [
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25"
+      ]
+    },
+    {
+      "name": "Scenario",
+      "members": [
+        "Actual",
+        "Budget",
+        "Forecast_Base",
+        "Forecast_Upside",
+        "Forecast_Downside",
+        "Var_Act_vs_Bud",
+        "Var_Pct"
+      ]
+    },
+    {
+      "name": "Entity",
+      "hierarchy": {
+        "Total_Global": {
+          "North_America": [
+            "NA_US_01",
+            "NA_CA_02"
+          ],
+          "EMEA": [
+            "EMEA_UK_03",
+            "EMEA_DE_04",
+            "EMEA_FR_05"
+          ],
+          "APAC": [
+            "APAC_AU_06",
+            "APAC_SG_07"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Segment",
+      "members": [
+        "Total_Segments",
+        "Enterprise",
+        "Mid-Market",
+        "Small Business",
+        "Startup"
+      ]
+    }
+  ]
+}

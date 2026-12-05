@@ -1,0 +1,12 @@
+account_code,account_name,Actual,Budget,variance_amt,variance_pct,variance_status
+40100,Gross Subscription & New ARR Revenue,17151201.57,17454173.91,-302972.34,-1.74,Unfavorable
+40200,Expansion & Seat Upgrade Revenue,82497.34,77549.36,4947.98,6.38,Favorable
+40300,Billing Leakage / Contraction & Write-Offs,-123693.24,-105127.2,-18566.04,-17.66,Unfavorable
+40000,Net Recognized Revenue,17110005.67,17426596.07,-316590.4,-1.82,Unfavorable
+51100,COGS - Cloud Infrastructure & Hosting,2267773.92,2187729.07,80044.85,3.66,Unfavorable
+51200,COGS - Customer Support Operations,463869.0,440714.47,23154.53,5.25,Unfavorable
+51300,COGS - Payment Gateway & Bank Fees,355417.98,344506.88,10911.1,3.17,Unfavorable
+51000,Total Cost of Goods Sold (COGS),3087060.9,2972950.42,114110.48,3.84,Unfavorable
+49000,Gross Profit,14022944.77,14453645.65,-430700.88,-2.98,Unfavorable
+61100,OpEx - Customer Acquisition (S&M / CAC),1460340.71,1518892.6300000001,-58551.92,-3.85,Favorable
+70000,Operating Contribution Margin,12562604.06,12934753.02,-372148.96,-2.88,Unfavorable
